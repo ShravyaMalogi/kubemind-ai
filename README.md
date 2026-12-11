@@ -10,7 +10,7 @@ KubeMind combines Kubernetes diagnostics with AI-generated insights to simplify 
   <img src="media/img01.png" width="100%" />
   <img src="media/img02.png" width="100%" />
   <img src="media/img03.png" width="100%" />
-  <img src="media/img04.png" width="100%" />
+  <img src="media/img.png" width="100%" />
   <img src="media/img05.png" width="100%" />
 </p>
 
