@@ -4,15 +4,21 @@ An AI-powered DevOps assistant that analyzes Kubernetes pod issues, identifies p
 
 KubeMind combines Kubernetes diagnostics with AI-generated insights to simplify infrastructure monitoring and troubleshooting.
 
-## 📸 Dashboard Preview
+### 📸 Dashboard Preview
 
 <p align="center">
   <img src="media/img01.png" width="100%" />
   <img src="media/img02.png" width="100%" />
+</p>
+
+### 📱 App in Action
+
+<p align="center">
   <img src="media/img03.png" width="100%" />
   <img src="media/img04.png?v=1" width="100%" />
   <img src="media/img05.png" width="100%" />
 </p>
+
 
 ## ✨ Features
 
@@ -35,39 +41,6 @@ KubeMind combines Kubernetes diagnostics with AI-generated insights to simplify 
 | python-dotenv | Environment configuration |
 | Pytest | Automated testing |
 
-## 📂 Project Structure
-
-```text
-kubemind-ai/
-│
-├── app/
-│   ├── main.py
-│   └── dashboard.py
-│
-├── kubemind/
-│   ├── cluster.py
-│   ├── diagnostics.py
-│   └── logs.py
-│
-├── ai_engine/
-│   └── analyzer.py
-│
-├── tests/
-│   ├── test_cluster.py
-│   └── test_diagnostics.py
-│
-├── media/
-│   ├── img01.png
-│   ├── img02.png
-│   ├── img03.png
-│   ├── img04.png
-│   └── img05.png
-│
-├── requirements.txt
-├── .env.example
-├── .gitignore
-└── README.md
-```
 
 ## ⚙️ Getting Started
 
