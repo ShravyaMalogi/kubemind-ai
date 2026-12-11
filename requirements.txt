@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+streamlit>=1.39
+kubernetes
+requests
+python-dotenv
+pytest
